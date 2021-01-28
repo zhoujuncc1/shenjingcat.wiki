@@ -3,6 +3,9 @@ In the briefest overview, ShenjingCat consists of three main part:
 2. SNN - SNN Inference using catSNN package
 3. CQ Training - The near-lossless transfer learning algorithm for rate encoded SNN. 
 
+## CNN
+CNN is supported natively by PyTorch.
+
 ## SNN
 The SNN currently supports the following layers:
 
